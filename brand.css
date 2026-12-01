@@ -1,0 +1,67 @@
+body{
+    background-color: #FAF3E7;
+    color: #333333;
+    font-family:Verdana, sans-serif;
+}
+header h2{
+    font-family: Georgia, serif;
+    color:#FFFFFF;
+    align-items: center;
+}
+img[alt="Storefront Image"]{
+    max-width: 100rem;
+    height: 100rem;
+    align-items: center;
+    flex: center;
+}
+img[alt="Sweet Oak Bakery Logo"]{
+    width: 100px;
+    height: 100px;
+    align-items: center;
+    display: flex;
+}
+nav{
+    background-color: #1F3A3D;
+    padding: 10px 20px;
+    margin: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul li a{
+    color: #C7622D;
+    text-decoration: none;
+    margin: 0 10px;
+}
+nav ul li a:hover{
+    text-decoration: none;
+    color: #D9C4B0;
+}
+nav ul li a:active{
+    font-weight: bold;
+    color: #D9C4B0;
+}
+nav ul{
+    list-style-type: none;
+    display: flex;
+    margin: 24px 0;
+    padding: 24px 0;
+}
+nav ul li{
+    margin: 24px;
+    display: flex;
+}
+button{
+    background-color: #1F3A3D;
+    color: #C7622D;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.featured-items{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 24px 0;
+    text-align: underover;
+}
